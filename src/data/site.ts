@@ -165,8 +165,8 @@ export const siteConfig = {
       "https://yjs.njupt.edu.cn/dsgl/nocontrol/college/dsfcxq.htm?dsJbxxId=22f2f2c29c3c46178ac1f0f92911e65d",
     homepageLabel: { zh: "南京邮电大学导师主页", en: "Supervisor homepage (NJUPT)" },
     profile: {
-      zh: "左益平，南邮计算机学院讲师、硕士生导师，东南大学博士。长期担任期刊 IEEE TWC、TVT、TCOM、TMC 等期刊的审稿人，主持国家自然科学基金青年项目与江苏省高等学校基础科学（自然科学）面上项目等科研项目，参与国家自然科学基金专项项目。",
-      en: "Yiping Zuo is a lecturer and master supervisor at the School of Computer Science, NJUPT, and received her Ph.D. from Southeast University. She has served as a reviewer for IEEE TWC, TVT, TCOM, and TMC, led the NSFC Young Scientists Fund project and a Jiangsu higher education basic science project, and participated in an NSFC special project.",
+      zh: "左益平，硕士生导师，东南大学博士，博士期间师从金石教授，现为南京邮电大学校长肖甫教授领衔的科研团队成员。长期担任 IEEE TWC、TVT、TCOM、TMC 等期刊审稿人，主持国家自然科学基金青年项目、江苏省高等学校基础科学（自然科学）面上项目等科研项目，参与国家自然科学基金专项项目。",
+      en: "Yiping Zuo is a supervisor of master's students and received her Ph.D. from Southeast University under the supervision of Professor Shi Jin. She is currently a member of the research team led by Professor Fu Xiao, President of Nanjing University of Posts and Telecommunications. She has served as a reviewer for journals including IEEE TWC, TVT, TCOM, and TMC. She has led research projects funded by the National Natural Science Foundation of China (NSFC) Young Scientists Fund and the General Program for Basic Science (Natural Science) Research in Jiangsu Higher Education Institutions, and participated in an NSFC special project.",
     },
     interests: {
       zh: "多模态感知、无线通信、人工智能、边缘计算、通信感知一体化、计算机视觉、计算机听觉",

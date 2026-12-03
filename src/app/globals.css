@@ -116,7 +116,7 @@
     "Source Han Sans SC", system-ui, sans-serif;
 
   /* 布局 token（utility：h-header / py-section / max-w-content） */
-  --spacing-header: 96px;
+  --spacing-header: 90px;
   --spacing-section: clamp(72px, 7vw, 112px);
   --container-content: 1440px;
 

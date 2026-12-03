@@ -24,9 +24,9 @@ export function Hero({ slide, lang }: { slide: HeroSlide; lang: Lang }) {
           <h1
             id="hero-title"
             className={cn(
-              "mt-3 text-3xl leading-tight font-bold tracking-tight break-words text-white sm:mt-4 sm:text-5xl",
+              "mt-3 text-2xl leading-tight font-bold tracking-tight break-words text-white sm:mt-4 sm:text-5xl",
               lang === "zh"
-                ? "max-w-none md:text-[clamp(2rem,5vw,4.5rem)] md:whitespace-nowrap"
+                ? "max-w-none md:text-[clamp(2rem,5vw,4rem)] md:whitespace-nowrap"
                 : "max-w-3xl md:text-7xl"
             )}
           >

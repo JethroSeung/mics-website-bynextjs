@@ -93,7 +93,7 @@ export function HomePage({ lang }: { lang: Lang }) {
       zh: "首页展示部分课题组成员，完整名单可进入团队成员页面查看。",
       en: "Selected members are shown here. Visit the team page for the full list.",
     },
-    joinTitle: { zh: "加入我们（本科生/研究生）", en: "Join Us (Undergraduate / Graduate)" },
+    joinTitle: { zh: "加入我们（研究生/本科生）", en: "Join Us (Graduate / Undergraduate)" },
     viewAllMembers: { zh: "查看更多成员", en: "View all members" },
     viewMedengRecruitment: { zh: "查看医工交叉招新任务", en: "View medical-engineering recruitment tasks" },
     viewDisasterRecruitment: { zh: "查看灾害感知招新任务", en: "View disaster-sensing recruitment tasks" },
@@ -181,7 +181,7 @@ export function HomePage({ lang }: { lang: Lang }) {
                 <h3 className="text-2xl font-bold text-body sm:text-3xl">
                   {t(supervisor.name, lang)}
                 </h3>
-                <p className="mt-1 text-xs leading-relaxed text-body-secondary sm:mt-1.5 sm:text-base">
+                <p className="mt-1 text-xs font-semibold leading-relaxed text-body-secondary sm:mt-1.5 sm:text-base">
                   {t(supervisor.title, lang)} · {t(siteConfig.contact.affiliation, lang)}
                 </p>
                 <div className="mt-4 flex flex-col gap-2 text-xs sm:text-sm lg:hidden">
@@ -203,7 +203,7 @@ export function HomePage({ lang }: { lang: Lang }) {
               </div>
               <dl className="col-span-2 row-start-3 flex flex-col gap-5 lg:col-span-1 lg:col-start-2 lg:mt-8 lg:gap-7">
                 <div>
-                  <dt className="text-xs font-semibold tracking-widest text-body-muted uppercase sm:text-sm">
+                  <dt className="text-xs font-semibold tracking-widest text-body uppercase sm:text-sm">
                     {t(copy.profile, lang)}
                   </dt>
                   <dd className="mt-2 text-sm leading-relaxed text-body-secondary sm:text-base md:text-lg">
@@ -211,7 +211,7 @@ export function HomePage({ lang }: { lang: Lang }) {
                   </dd>
                 </div>
                 <div>
-                  <dt className="text-xs font-semibold tracking-widest text-body-muted uppercase sm:text-sm">
+                  <dt className="text-xs font-semibold tracking-widest text-body uppercase sm:text-sm">
                     {t(copy.interests, lang)}
                   </dt>
                   <dd className="mt-2 text-sm leading-relaxed text-body-secondary sm:text-base md:text-lg lg:mt-2.5">
@@ -220,7 +220,7 @@ export function HomePage({ lang }: { lang: Lang }) {
                 </div>
                 <div className="hidden flex-wrap gap-x-12 gap-y-6 lg:flex">
                   <div>
-                    <dt className="text-sm font-semibold tracking-widest text-body-muted uppercase">
+                    <dt className="text-sm font-semibold tracking-widest text-body">
                       Email
                     </dt>
                     <dd className="mt-2.5 text-base md:text-lg">
@@ -233,7 +233,7 @@ export function HomePage({ lang }: { lang: Lang }) {
                     </dd>
                   </div>
                   <div>
-                    <dt className="text-sm font-semibold tracking-widest text-body-muted uppercase">
+                    <dt className="text-sm font-semibold tracking-widest text-body uppercase">
                       {t(copy.homepage, lang)}
                     </dt>
                     <dd className="mt-2.5 text-base md:text-lg">
